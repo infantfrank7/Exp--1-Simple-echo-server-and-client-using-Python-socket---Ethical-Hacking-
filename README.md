@@ -1,6 +1,10 @@
 ## Echoserver
 Echo server and client using python socket
 
+## Name : Infant Jesus S
+## Register Number : 21224240058
+## Date : 13-08-2025
+
 ## AIM:
 To develop a simple webserver to serve html programming pages.
 
